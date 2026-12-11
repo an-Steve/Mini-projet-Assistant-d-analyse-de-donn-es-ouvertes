@@ -1,0 +1,14 @@
+streamlit>=1.38.0
+plotly>=5.22.0
+pandas>=2.2.0
+duckdb>=1.1.0
+mcp>=1.6.0,<2.0.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-mcp-adapters>=0.1.0
+langgraph>=0.2.0
+nest-asyncio>=1.6.0
+matplotlib>=3.9.0
+jupyter>=1.0.0
+nbconvert>=7.16.0
+ipykernel>=6.29.0
