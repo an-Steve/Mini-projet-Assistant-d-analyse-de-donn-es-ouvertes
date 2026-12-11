@@ -82,8 +82,8 @@ def build_dashboard_figure(
 
     is_dark = str(theme).lower() != "light"
     template = "plotly_dark" if is_dark else "plotly_white"
-    bg_color = "#0b1020" if is_dark else "#ffffff"
-    paper_color = "#0b1020" if is_dark else "#f8fafc"
+    bg_color = "#0f172a" if is_dark else "#f8fafc"
+    paper_color = "#131c31" if is_dark else "#ffffff"
     font_color = "#e2e8f0" if is_dark else "#0f172a"
 
     fig = make_subplots(
